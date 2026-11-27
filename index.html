@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Devanand T.B — Computer Science and Engineering graduate specializing in Artificial Intelligence and Machine Learning. Projects in forecasting, legal NLP, data analytics, and software engineering."
+    />
+    <meta name="author" content="Devanand T.B" />
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="Devanand T.B — AI, ML &amp; Software Engineering Portfolio" />
+    <meta
+      property="og:description"
+      content="Computer Science and Engineering graduate specializing in Artificial Intelligence and Machine Learning. Building intelligence into everyday solutions."
+    />
+    <meta property="og:type" content="website" />
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="Devanand T.B — AI &amp; ML Developer Portfolio" />
+    <meta name="twitter:description" content="Building intelligence into everyday solutions." />
+
+    <title>Devanand T.B — AI, ML &amp; Software Engineering Portfolio</title>
+
+    <script>
+      (function () {
+        try {
+          var stored = localStorage.getItem('theme');
+          var prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+          if (stored === 'dark' || (!stored && prefersDark)) {
+            document.documentElement.classList.add('dark');
+          }
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
