@@ -13,7 +13,7 @@ export const personalInfo = {
   githubUrl: 'https://github.com/devanandtb1-max',
   linkedinUrl: 'https://www.linkedin.com/in/devanand-tb-589030274',
   // Provide a path (e.g. '/profile-photo.webp') once the approved portrait asset is placed in public/.
-  profilePhotoUrl: null as string | null,
+  profilePhotoUrl: '/profile-photo.webp' as string | null,
   // Provide a path (e.g. '/Devanand_TB_Resume.pdf') only when an approved resume file is added to public/.
   resumeUrl: null as string | null,
   education: {

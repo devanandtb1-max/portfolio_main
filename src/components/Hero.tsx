@@ -115,18 +115,18 @@ export default function Hero() {
 
               {/* Subtle offset editorial accent block */}
               <div
-                className="absolute -bottom-3 -right-3 w-full h-full rounded-2xl bg-forest/15 dark:bg-forest-light/15"
+                className="absolute -bottom-3 -right-3 w-24 h-40 rounded-2xl bg-forest dark:bg-forest-light/80"
                 aria-hidden="true"
               />
 
               {/* Portrait frame */}
-              <div className="relative aspect-[4/4.6] w-full rounded-2xl overflow-hidden bg-accent-warm dark:bg-dark-surface border border-stone/60 dark:border-dark-border">
+              <div className="relative aspect-[4/4.35] w-full rounded-2xl overflow-hidden bg-accent-warm dark:bg-dark-surface border border-stone/60 dark:border-dark-border">
                 {showPhoto ? (
                   <img
                     src={personalInfo.profilePhotoUrl!}
                     alt={`Portrait of ${personalInfo.name}`}
                     onError={() => setImgError(true)}
-                    className="w-full h-full object-cover object-center"
+                    className="w-full h-full object-cover object-top pt-3"
                     loading="eager"
                   />
                 ) : (
